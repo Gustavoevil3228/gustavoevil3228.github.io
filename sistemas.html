@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistemas · Gustavo</title>
+  <meta name="description" content="Cinco sistemas feitos pelo Gustavo, cada um rodando na sua própria página, com dados de exemplo.">
+  <meta name="theme-color" content="#07080c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307080c'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='38' fill='%23c6ff4a'%3Eg.%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css?v=14">
+  <link rel="stylesheet" href="assets/css/paginas.css?v=14">
+  <link rel="stylesheet" href="assets/css/demos.css?v=14">
+</head>
+<body data-pagina="sistemas">
+  <main>
+    <section class="topo-pagina">
+      <canvas class="hero__canvas" id="hero-canvas" data-x="0.78" data-r="0.2" data-pontos="800" aria-hidden="true"></canvas>
+      <div class="hero__luz" aria-hidden="true"></div>
+      <div class="wrap topo-pagina__conteudo">
+        <span class="olho" data-revela>Sistemas · 05</span>
+        <h1>
+          <span class="linha-mask"><span style="--i:0">Não é print.</span></span>
+          <span class="linha-mask"><span style="--i:1">É o sistema <em>rodando.</em></span></span>
+        </h1>
+        <div class="topo-pagina__rodape">
+          <p class="lead" data-revela style="--i:2">Cada sistema tem a sua página. Abra e use: leia notas fiscais, valide planilhas, consolide dados, abra um chamado, assine uma entrega na tela.</p>
+          <span class="aviso-demo" data-revela style="--i:3"><b>●</b> Dados fictícios. Nada sai do seu navegador.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" style="padding-top:40px">
+      <div class="wrap">
+        <div class="bento" id="bento"></div>
+      </div>
+    </section>
+
+    <section class="secao" style="padding-top:0">
+      <div class="wrap proxima" data-revela>
+        <small>Gostou de algum?</small>
+        <a href="index.html#contato" data-rotulo="Contato">Vamos conversar <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/config.js?v=14"></script>
+  <script src="assets/js/core.js?v=14"></script>
+  <script src="assets/js/sistemas-dados.js?v=14"></script>
+  <script src="assets/js/demos/janela.js?v=14"></script>
+  <script src="assets/js/pagina-sistemas.js?v=14"></script>
+</body>
+</html>

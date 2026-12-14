@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gustavo · Sites e sistemas sob medida</title>
+  <meta name="description" content="Portfólio do Gustavo: sites que dão vontade de clicar e sistemas que tiram o trabalho repetitivo das pessoas. Teste cada sistema, com dados de exemplo.">
+  <meta name="theme-color" content="#07080c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307080c'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='38' fill='%23c6ff4a'%3Eg.%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css?v=14">
+  <link rel="stylesheet" href="assets/css/paginas.css?v=14">
+  <link rel="stylesheet" href="assets/css/demos.css?v=14">
+</head>
+<body class="is-loading" data-pagina="inicio">
+
+  <!-- carregamento (só na primeira visita) -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__nome">
+      <span style="--i:0">g</span><span style="--i:1">u</span><span style="--i:2">s</span><span style="--i:3">t</span><span style="--i:4">a</span><span style="--i:5">v</span><span style="--i:6">o</span><span style="--i:7">.</span>
+    </div>
+    <div class="loader__rodape">
+      <span>sites &amp; sistemas sob medida<br>preparando as demonstrações…</span>
+      <span class="loader__pct" id="loader-pct">0</span>
+    </div>
+    <i class="loader__barra" id="loader-barra"></i>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <canvas class="hero__canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero__luz" aria-hidden="true"></div>
+      <div class="hero__luz hero__luz--2" aria-hidden="true"></div>
+      <div class="hero__tags" aria-hidden="true">
+        <span class="hero__tag" style="--c:#69C202;left:63%;top:22%">Inplak Hub</span>
+        <span class="hero__tag" style="--c:#ff6a13;left:76%;top:40%">Provarejo</span>
+        <span class="hero__tag" style="--c:#ff4d4d;left:68%;top:60%">ND Maker</span>
+        <span class="hero__tag" style="--c:#a9c3ff;left:83%;top:28%">Hub Por Amor</span>
+        <span class="hero__tag" style="--c:#4caf50;left:80%;top:72%">Mobile 3D</span>
+        <span class="hero__tag" style="--c:#38e1e8;left:58%;top:78%">Consolidador</span>
+      </div>
+      <div class="wrap hero__conteudo">
+        <span class="olho" data-revela>Gustavo · desenvolvedor</span>
+        <h1 id="hero-titulo">
+          <span class="linha-mask"><span style="--i:0">Eu transformo</span></span>
+          <span class="linha-mask"><span style="--i:1">rotina em</span></span>
+          <span class="linha-mask"><span style="--i:2"><span class="troca" id="troca"><span class="is-atual">sistema.</span><span>site.</span><span>automação.</span><span>aplicativo.</span></span></span></span>
+        </h1>
+        <div class="hero__rodape">
+          <p class="lead" data-revela style="--i:3">Sites que dão vontade de clicar e sistemas que fazem sozinhos o trabalho repetitivo de uma equipe. <strong>Aqui você não só olha: testa cada um deles.</strong></p>
+          <div class="hero__acoes" data-revela style="--i:4">
+            <a href="sistemas.html" class="btn btn--cheio magnetic" data-rotulo="Sistemas">Testar os sistemas
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+            <a href="sites.html" class="btn btn--linha magnetic" data-rotulo="Sites">Ver os sites</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero__rolar" aria-hidden="true">ROLE<i></i></div>
+    </section>
+
+    <!-- faixa de tecnologias -->
+    <div class="faixa" aria-hidden="true">
+      <div class="faixa__trilho" id="faixa">
+        <div class="faixa__grupo">
+          <span class="faixa__item">Python</span><span class="faixa__item">JavaScript</span><span class="faixa__item">TypeScript</span>
+          <span class="faixa__item">Next.js</span><span class="faixa__item">Supabase</span><span class="faixa__item">DuckDB</span>
+          <span class="faixa__item">Power BI</span><span class="faixa__item">PWA</span><span class="faixa__item">OCR</span>
+          <span class="faixa__item">IA local</span><span class="faixa__item">Automação de e-mail</span><span class="faixa__item">Excel</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- números -->
+    <div class="numeros">
+      <div class="numero" data-revela style="--i:0"><b data-conta="9">0</b><span>projetos no portfólio</span></div>
+      <div class="numero" data-revela style="--i:1"><b data-conta="5">0</b><span>sistemas para testar agora</span></div>
+      <div class="numero" data-revela style="--i:2"><b data-conta="4">0</b><span>sites publicados</span></div>
+      <div class="numero" data-revela style="--i:3"><b data-conta="0">0</b><span>coisas para instalar</span></div>
+    </div>
+
+    <!-- manifesto -->
+    <section class="secao manifesto">
+      <div class="wrap">
+        <span class="olho" data-revela>O que eu faço</span>
+        <p id="manifesto">Toda empresa tem uma tarefa que alguém repete toda semana. Copiar nota para planilha. Conferir uma planilha contra outra. Avisar o setor do lado. Eu escrevo o *programa* que faz isso *sozinho*, e o *site* que faz o cliente querer entrar.</p>
+      </div>
+    </section>
+
+    <!-- portas para as páginas -->
+    <section class="secao" style="padding-top:0">
+      <div class="wrap">
+        <span class="olho" data-revela>Por onde começar</span>
+        <h2 class="titulo" style="margin-bottom:54px">
+          <span class="linha-mask"><span style="--i:0">Escolha uma porta.</span></span>
+        </h2>
+        <div class="portas">
+          <a class="porta" href="sites.html" data-rotulo="Sites" style="--c:#ff6a13" data-revela data-cursor="abrir">
+            <span class="porta__num">01 — 4 sites no ar</span>
+            <h3>Sites que fazem a pessoa <em>clicar.</em></h3>
+            <p>Simulador de fachada, expositor em 3D, planejador de obra e quiz. Espie cada site e mexa num pedacinho dele.</p>
+            <span class="porta__ir"><i>→</i> Ver os sites</span>
+            <div class="porta__vitrine leque" aria-hidden="true">
+              <img src="assets/img/sites/poramor.jpg" alt="" loading="lazy">
+              <img src="assets/img/sites/mobile.jpg" alt="" loading="lazy">
+              <img src="assets/img/sites/provarejo.jpg" alt="" loading="lazy">
+              <img src="assets/img/sites/inplak.jpg" alt="" loading="lazy">
+            </div>
+          </a>
+          <a class="porta" href="sistemas.html" data-rotulo="Sistemas" style="--c:#69C202;--i:1" data-revela data-cursor="testar">
+            <span class="porta__num">02 — 5 sistemas funcionando</span>
+            <h3>Não é print. É o sistema <em>rodando.</em></h3>
+            <p>Leia notas fiscais, valide planilhas, consolide dados, abra um chamado e assine uma entrega na tela. Cada sistema tem a sua página.</p>
+            <span class="porta__ir"><i>→</i> Testar os sistemas</span>
+            <div class="porta__vitrine mosaico" aria-hidden="true">
+              <div><div class="pv pv-nd"></div></div>
+              <div><div class="pv pv-ihub"></div></div>
+              <div><div class="pv pv-prest"></div></div>
+              <div><div class="pv pv-hpa"></div></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESSO -->
+    <section class="secao" id="processo" style="padding-top:0">
+      <div class="wrap processo">
+        <div class="processo__fixo">
+          <span class="olho" data-revela>Como eu trabalho</span>
+          <h2 class="titulo">
+            <span class="linha-mask"><span style="--i:0">Do problema</span></span>
+            <span class="linha-mask"><span style="--i:1">ao sistema <em>no ar.</em></span></span>
+          </h2>
+          <p class="lead" data-revela style="--i:2;margin-top:22px">Não entrego só o código. Entrego algo que a equipe consegue usar sozinha, com segurança para errar e voltar atrás.</p>
+        </div>
+        <div class="passos" id="passos">
+          <div class="passos__linha"><i id="passos-linha"></i></div>
+          <article class="passo" data-n="1" data-revela>
+            <h3>Entendo a rotina de verdade</h3>
+            <p>Antes de programar, olho a planilha, o e-mail e o papel que a equipe usa hoje. O sistema nasce do jeito que as pessoas já trabalham.</p>
+            <div class="passo__prova"><span>regras escritas em português</span><span>exemplos reais</span></div>
+          </article>
+          <article class="passo" data-n="2" data-revela>
+            <h3>Desenho o caminho mais simples</h3>
+            <p>Às vezes é um site, às vezes um programa no computador, às vezes um app no celular. Escolho o que menos atrapalha quem vai usar.</p>
+            <div class="passo__prova"><span>desktop, web ou celular</span><span>sem custo de servidor quando dá</span></div>
+          </article>
+          <article class="passo" data-n="3" data-revela>
+            <h3>Construo com rede de segurança</h3>
+            <p>Testes automáticos, modo teste para e-mails, backup antes de atualizar e login com autenticador quando o dado é sensível.</p>
+            <div class="passo__prova"><span>testes automáticos</span><span>modo teste</span><span>backup diário</span><span>2 fatores</span></div>
+          </article>
+          <article class="passo" data-n="4" data-revela>
+            <h3>Entrego, explico e acompanho</h3>
+            <p>Manual em linguagem simples, painel de saúde do sistema e atualização com um clique. A equipe não fica refém de mim.</p>
+            <div class="passo__prova"><span>LEIA-ME de verdade</span><span>atualizar.cmd</span><span>painel de saúde</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECNOLOGIAS -->
+    <section class="secao" id="tecnologias" style="padding-top:0">
+      <div class="wrap">
+        <span class="olho" data-revela>Tecnologias</span>
+        <h2 class="titulo">
+          <span class="linha-mask"><span style="--i:0">A ferramenta certa</span></span>
+          <span class="linha-mask"><span style="--i:1">para cada <span class="vazado">problema.</span></span></span>
+        </h2>
+        <div class="tec">
+          <div class="tec__item" data-revela style="--i:0"><i>desktop</i><b>Python</b><span>Leitura de PDF e OCR, Excel, e-mail automático, executável para Windows.</span></div>
+          <div class="tec__item" data-revela style="--i:1"><i>web</i><b>Next.js + TypeScript</b><span>Sistemas internos completos, com permissões por setor e banco Prisma.</span></div>
+          <div class="tec__item" data-revela style="--i:2"><i>dados</i><b>DuckDB + Power BI</b><span>Milhares de linhas consolidadas e painéis que se atualizam sozinhos.</span></div>
+          <div class="tec__item" data-revela style="--i:3"><i>tempo real</i><b>Supabase</b><span>Login, banco e atualização ao vivo sem pagar servidor.</span></div>
+          <div class="tec__item" data-revela style="--i:4"><i>sites</i><b>HTML, CSS e JS puros</b><span>Sites rápidos, com animações e simuladores, hospedados de graça.</span></div>
+          <div class="tec__item" data-revela style="--i:5"><i>celular</i><b>PWA e Flutter</b><span>Instala no celular como aplicativo, funciona até sem internet.</span></div>
+          <div class="tec__item" data-revela style="--i:6"><i>IA</i><b>IA local</b><span>Modelos rodando no próprio computador para reconhecer planilhas.</span></div>
+          <div class="tec__item" data-revela style="--i:7"><i>avisos</i><b>Telegram e e-mail</b><span>O sistema avisa a pessoa certa, na hora certa.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="secao contato" id="contato">
+      <div class="wrap">
+        <span class="olho" data-revela>Contato</span>
+        <h2 class="contato__grande">
+          <span class="linha-mask"><span style="--i:0">Qual rotina</span></span>
+          <span class="linha-mask"><span style="--i:1" class="vazado">a gente</span></span>
+          <span class="linha-mask"><span style="--i:2">automatiza<em style="font-style:normal;color:var(--accent)">?</em></span></span>
+        </h2>
+        <div class="briefing">
+          <div class="briefing__form" data-revela>
+            <div class="briefing__grupo">
+              <b>O que você precisa?</b>
+              <div class="opcoes" data-grupo="tipo">
+                <button class="opcao" data-v="um site">Um site</button>
+                <button class="opcao" data-v="um sistema interno">Um sistema interno</button>
+                <button class="opcao" data-v="automatizar uma planilha">Automatizar planilha</button>
+                <button class="opcao" data-v="um aplicativo de celular">App de celular</button>
+                <button class="opcao" data-v="um painel de dados">Painel de dados</button>
+              </div>
+            </div>
+            <div class="briefing__grupo">
+              <b>Para quem?</b>
+              <div class="opcoes" data-grupo="quem" data-unico>
+                <button class="opcao" data-v="para a minha empresa">Minha empresa</button>
+                <button class="opcao" data-v="para um cliente meu">Um cliente</button>
+                <button class="opcao" data-v="para uma vaga">Vaga de emprego</button>
+              </div>
+            </div>
+            <div class="briefing__grupo">
+              <b>Conte a rotina em uma frase</b>
+              <textarea class="campo" id="briefing-texto" placeholder="Ex.: toda segunda alguém confere 40 planilhas e manda e-mail para cada fornecedor."></textarea>
+            </div>
+          </div>
+          <div class="briefing__previa" data-revela style="--i:1">
+            <div class="briefing__previa-topo">
+              <span class="avatar">g.</span>
+              <div><b>Gustavo</b><small id="briefing-status">a mensagem se monta enquanto você escolhe</small></div>
+            </div>
+            <div class="bolha" id="briefing-bolha"></div>
+            <div class="briefing__acoes">
+              <a class="btn btn--cheio magnetic" id="btn-whats" href="#" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+              <a class="btn btn--linha magnetic" id="btn-email" href="#">Enviar por e-mail</a>
+              <a class="btn btn--linha magnetic" href="https://github.com/Gustavoevil3228" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/config.js?v=14"></script>
+  <script src="assets/js/core.js?v=14"></script>
+  <script src="assets/js/demos/janela.js?v=14"></script>
+</body>
+</html>

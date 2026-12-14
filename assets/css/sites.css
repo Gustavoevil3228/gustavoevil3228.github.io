@@ -1,0 +1,167 @@
+/* =========================================================================
+   Vitrines dos sites
+   ========================================================================= */
+
+@media (min-width: 901px) {
+  .painel {
+    transform: scale(calc(0.96 + var(--foco, 1) * 0.04));
+    opacity: calc(0.72 + var(--foco, 1) * 0.28);
+  }
+}
+
+.painel__info { overflow: hidden; }
+
+/* ------------------------------------------------ 1. fachada */
+.isca--fachada { grid-template-columns: minmax(190px, 0.9fr) 1fr; }
+.fachada__palco { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
+.fachada__palco svg { width: 100%; height: auto; }
+.fachada__palco .f-corpo, .fachada__palco .f-faixa { transition: fill 0.6s; }
+.fachada__palco .f-luz, .fachada__palco .f-estrelas { transition: opacity 0.8s; }
+.fachada__ctrl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
+.fachada__nome {
+  width: 140px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line-2);
+  background: var(--bg-2);
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-transform: uppercase;
+  outline: none;
+}
+.fachada__nome:focus { border-color: var(--c); }
+.fachada__cores { display: flex; gap: 6px; }
+.fachada__cor { width: 22px; height: 22px; border-radius: 50%; border: 2px solid transparent; outline: 1px solid var(--line-2); transition: transform 0.3s var(--ease); }
+.fachada__cor.is-on { border-color: #fff; transform: scale(1.15); }
+.fachada__noite { padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line-2); font-size: 13px; transition: background 0.3s; }
+.fachada__noite:hover { background: rgba(255, 255, 255, 0.08); }
+
+/* ------------------------------------------------ 2. obra */
+.isca--obra { grid-template-columns: minmax(210px, 1fr) 1fr; }
+.obra__palco { position: relative; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
+.obra__palco svg { width: 100%; height: auto; }
+.obra g { transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); transform-box: fill-box; transform-origin: center; }
+.obra .o-planta { stroke-dashoffset: 0; animation: tracejado 6s linear infinite; }
+@keyframes tracejado { to { stroke-dashoffset: -70; } }
+.obra .o-carimbo, .obra .o-estrutura, .obra .o-loja { opacity: 0; }
+.obra .o-carimbo { transform: scale(2.2) rotate(-12deg); }
+[data-etapa="1"] .o-carimbo { opacity: 1; transform: scale(1) rotate(-8deg); }
+[data-etapa="2"] .o-planta, [data-etapa="3"] .o-planta { opacity: 0.15; }
+[data-etapa="2"] .o-estrutura { opacity: 1; }
+[data-etapa="3"] .o-loja { opacity: 1; }
+.obra .o-cabo, .obra .o-carga { animation: guincho 2.6s ease-in-out infinite alternate; transform-box: view-box; }
+@keyframes guincho { to { transform: translateY(26px); } }
+.obra .o-confete rect { opacity: 0; }
+[data-etapa="3"] .o-confete rect { animation: confete 2.2s linear infinite; animation-delay: var(--d); }
+@keyframes confete { 0% { opacity: 1; transform: translateY(0) rotate(0); } 100% { opacity: 0; transform: translateY(120px) rotate(320deg); } }
+.placa {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  width: 92px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #f4f1ea;
+  color: #1a1a1a;
+  font-family: var(--font-mono);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
+}
+.placa__topo { background: #ff6a13; color: #1a0c03; font-size: 8px; font-weight: 700; letter-spacing: 0.12em; padding: 4px 6px; text-align: center; }
+.placa__linha { padding: 5px 6px 2px; }
+.placa__linha small { display: block; font-size: 7px; color: #777; letter-spacing: 0.1em; }
+.placa__linha b { font-size: 10px; color: #c2560f; }
+.placa__barras { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; padding: 4px 6px 6px; }
+.placa__barras i { height: 4px; background: #ddd5c8; transition: background 0.4s; }
+.placa__barras i.is-on { background: #ff6a13; }
+.obra__range { width: 100%; margin: 10px 0 2px; accent-color: var(--c); }
+.obra__etapas { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 10.5px; color: var(--muted); }
+.obra__etapas span.is-on { color: var(--c); }
+.obra__frase { margin-top: 8px !important; min-height: 2.6em; }
+
+/* ------------------------------------------------ 3. expositor 3D */
+.isca--expo { grid-template-columns: minmax(200px, 1fr) 1fr; }
+.expo__cena {
+  position: relative;
+  height: 180px;
+  perspective: 700px;
+  cursor: grab;
+  touch-action: none;
+  border-radius: 12px;
+  background: radial-gradient(60% 60% at 50% 45%, #4a372b, #241912);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+.expo__cena:active { cursor: grabbing; }
+.expo { position: absolute; left: 50%; top: 52%; width: 0; height: 0; transform-style: preserve-3d; }
+.expo__sombra { position: absolute; left: 50%; bottom: 12px; width: 180px; height: 26px; margin-left: -90px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0, 0, 0, 0.5), transparent); }
+.cub {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-style: preserve-3d;
+  transform: translate(-50%, -50%) translate3d(var(--t));
+  transition: transform 1s var(--ease);
+}
+.face { position: absolute; left: 50%; top: 50%; backface-visibility: hidden; }
+.face--madeira { background: repeating-linear-gradient(90deg, #c29467 0 5px, #ad7f50 5px 8px, #c8996b 8px 14px, #b4855a 14px 17px); }
+.face--inox { background: linear-gradient(135deg, #f2f5f8, #9aa5b1 45%, #e3e8ec 70%, #b6bfc8); }
+.face--fruta { background: radial-gradient(circle at 50% 50%, #e63946 0 2.5px, transparent 3.5px) 0 0 / 12px 12px, radial-gradient(circle at 50% 50%, #ffb703 0 2px, transparent 3px) 6px 6px / 12px 12px, #3c9d4a; }
+.face--ferro { background: #1d1f23; }
+.face--tr, .face--esq { filter: brightness(0.72); }
+.face--dir { filter: brightness(0.86); }
+.face--baixo { filter: brightness(0.5); }
+.face--cima { filter: brightness(1.08); }
+.p-tampo { --t: 0px, -42px, 0px; }
+.p-bandeja { --t: 0px, -33px, 0px; }
+.p-lat-esq { --t: -74px, -2px, 0px; }
+.p-lat-dir { --t: 74px, -2px, 0px; }
+.p-base { --t: 0px, 30px, 0px; }
+.p-gav-1 { --t: -34px, 14px, 38px; }
+.p-gav-2 { --t: 34px, 14px, 38px; }
+.p-perna-1 { --t: -74px, 3px, -40px; }
+.p-perna-2 { --t: 74px, 3px, -40px; }
+.is-explodido .p-tampo { --t: 0px, -96px, 0px; }
+.is-explodido .p-bandeja { --t: 0px, -68px, 0px; }
+.is-explodido .p-lat-esq { --t: -112px, -2px, 0px; }
+.is-explodido .p-lat-dir { --t: 112px, -2px, 0px; }
+.is-explodido .p-base { --t: 0px, 62px, 0px; }
+.is-explodido .p-gav-1 { --t: -36px, 22px, 92px; }
+.is-explodido .p-gav-2 { --t: 36px, 22px, 92px; }
+.is-explodido .p-perna-1 { --t: -140px, 6px, -70px; }
+.is-explodido .p-perna-2 { --t: 140px, 6px, -70px; }
+.expo__btn { margin-top: 10px; padding: 9px 14px; border-radius: 10px; border: 1px solid var(--line-2); font-size: 13px; font-weight: 600; transition: background 0.3s, color 0.3s; }
+.expo__btn:hover { background: var(--c); color: var(--ci); border-color: var(--c); }
+.isca--expo .isca__link { display: flex; }
+
+/* ------------------------------------------------ 4. quiz */
+.isca--quiz { grid-template-columns: 84px 1fr; }
+.quiz__pata {
+  width: 84px;
+  height: 84px;
+  border-radius: 22px;
+  display: grid;
+  place-items: center;
+  font-size: 40px;
+  background: color-mix(in srgb, var(--c) 18%, transparent);
+  border: 1px solid color-mix(in srgb, var(--c) 40%, transparent);
+  animation: balanca 2.4s ease-in-out infinite;
+}
+.quiz__pata.is-lider { animation: pula 0.7s var(--ease) 3; }
+@keyframes balanca { 50% { transform: rotate(-8deg) translateY(-3px); } }
+@keyframes pula { 50% { transform: translateY(-14px) scale(1.12); } }
+.quiz { transition: opacity 0.25s, transform 0.25s; }
+.quiz.is-troca { opacity: 0; transform: translateX(16px); }
+.quiz__opcoes { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.quiz__op {
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  font-size: 13px;
+  text-align: left;
+  transition: background 0.25s, color 0.25s, border-color 0.25s, transform 0.25s var(--ease);
+}
+.quiz__op:hover { background: var(--c); color: var(--ci); border-color: var(--c); transform: translateY(-2px); }
+
+@media (max-width: 1080px) {
+  .isca--fachada, .isca--obra, .isca--expo { grid-template-columns: 1fr; }
+}

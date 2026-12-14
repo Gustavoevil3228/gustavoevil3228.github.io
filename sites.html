@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sites · Gustavo</title>
+  <meta name="description" content="Sites feitos pelo Gustavo: simulador de fachada, expositor em 3D, planejador de obra e quiz. Espie cada um e mexa nele.">
+  <meta name="theme-color" content="#07080c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307080c'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='38' fill='%23c6ff4a'%3Eg.%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css?v=14">
+  <link rel="stylesheet" href="assets/css/paginas.css?v=14">
+  <link rel="stylesheet" href="assets/css/sites.css?v=14">
+</head>
+<body data-pagina="sites">
+  <main>
+    <section class="topo-pagina">
+      <canvas class="hero__canvas" id="hero-canvas" data-x="0.78" data-r="0.2" data-pontos="800" aria-hidden="true"></canvas>
+      <div class="hero__luz" aria-hidden="true"></div>
+      <div class="wrap topo-pagina__conteudo">
+        <span class="olho" data-revela>Sites · 04</span>
+        <h1>
+          <span class="linha-mask"><span style="--i:0">Sites que fazem</span></span>
+          <span class="linha-mask"><span style="--i:1">a pessoa <em>clicar.</em></span></span>
+        </h1>
+        <div class="topo-pagina__rodape">
+          <p class="lead" data-revela style="--i:2">Cada site tem algo para mexer: um simulador, um quiz, uma peça em 3D. Experimente um pedacinho aqui, espie a página inteira e, se gostar, abra o site de verdade.</p>
+          <div class="hero__rolar" style="position:static;transform:none" aria-hidden="true">ROLE<i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sites">
+      <div class="horizontal" id="horizontal">
+        <div class="horizontal__fixo">
+          <div class="horizontal__trilho" id="trilho"></div>
+          <div class="horizontal__contador"><span id="painel-atual">01</span><span class="trilha"><i id="painel-trilha"></i></span><span id="painel-total">04</span></div>
+        </div>
+      </div>
+      <noscript>
+        <div class="wrap">
+          <p><a href="https://inplaklayouts-alt.github.io/site-da-inplak/">Inplak</a> ·
+            <a href="https://inplaklayouts-alt.github.io/site-da-provarejo/">Provarejo</a> ·
+            <a href="https://inplaklayouts-alt.github.io/site-da-mobile/">Mobile Expositores</a> ·
+            <a href="https://gustavoevil3228.github.io/site-por-amor/">Por Amor Pet Shop</a></p>
+        </div>
+      </noscript>
+    </section>
+
+    <section class="secao" style="padding-top:90px">
+      <div class="wrap proxima" data-revela>
+        <small>Próxima página</small>
+        <a href="sistemas.html" data-rotulo="Sistemas">Agora, os sistemas <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/config.js?v=14"></script>
+  <script src="assets/js/core.js?v=14"></script>
+  <script src="assets/js/sites.js?v=14"></script>
+</body>
+</html>
